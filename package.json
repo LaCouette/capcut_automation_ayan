@@ -1,0 +1,17 @@
+{
+  "name": "capcut-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Capcut automation with Browserless + MySQL",
+  "main": "capcut_automation.js",
+  "scripts": {
+    "start": "node capcut_automation.js",
+    "start:local": "USE_BROWSERLESS=false node capcut_automation.js"
+  },
+  "dependencies": {
+    "puppeteer-real-browser": "^1.3.10",
+    "puppeteer-core": "^21.0.0",
+    "mysql2": "^3.6.0",
+    "dotenv": "^16.3.1"
+  }
+}

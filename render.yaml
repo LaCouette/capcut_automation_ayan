@@ -1,0 +1,20 @@
+services:
+  - type: cron
+    name: capcut-automation
+    runtime: node
+    schedule: "0 */6 * * *"
+    buildCommand: npm install
+    startCommand: node capcut_automation.js
+    envVars:
+      - key: USE_BROWSERLESS
+        value: "true"
+      - key: BROWSERLESS_TOKEN
+        sync: false
+      - key: PROXY_PASS
+        sync: false
+      - key: TOOL_EMAIL
+        sync: false
+      - key: TOOL_PASSWORD
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
